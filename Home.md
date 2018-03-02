@@ -20,4 +20,4 @@ Some people may know that [Pecon7 hosts a site called old.block.land](https://ol
 
 ***
 
-To read about how this came to be, check out the [Introduction](https://github.com/Ahe4d/blockland-20-mac/wiki/Introduction) wiki page.
+If you want to check out how this came to be, check out the [Introduction](https://github.com/Ahe4d/blockland-20-mac/wiki/Introduction) wiki page.
