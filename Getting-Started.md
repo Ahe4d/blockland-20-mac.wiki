@@ -8,6 +8,7 @@ To start the client, run `run.command`.
 
 ## Dedicated server
 To start a dedicated server in online mode, run `dedicated.command`.
+
 To start a dedicated server in LAN mode, run `dedicatedLAN.command`.
 
 ***
