@@ -1,4 +1,7 @@
-Running a client or dedicated server should be relatively simple.
+Getting started with running a client or dedicated server should be relatively simple. Hopefully you have an authentication key, because Steam users will not be able to play the full version. (unless someone makes a Steam patch or something)
+
+## First Things First
+You'll want to grab `blockland_20mac.dmg` from the [releases page](lol), open it, and drag the Blockland v20 folder inside to any location on your Mac. Once extracted...
 
 ## Client
 To start the client, run `run.command`.
