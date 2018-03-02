@@ -4,7 +4,7 @@
 Hi! My name's Ahead, and you're looking at my GitHub for an old version of the game [Blockland](https://blockland.us) for the Mac platform.
 
 ## What?
-This repo hosts a *native* Mac version of Blockland v20, not Wine.
+This repo hosts a **native** Mac version of Blockland v20, not Wine.
 
 ## Where?
 ![It's a Mac!](https://i.imgur.com/sAIdqts.png)
