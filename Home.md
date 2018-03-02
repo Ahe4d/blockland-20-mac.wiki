@@ -17,3 +17,7 @@ Some people may know that [Pecon7 hosts a site called old.block.land](https://ol
 
 ## How?
 [https://cloud.blockland.us/blobs/f5797c4decac42976c93ea87e58f882ed2a729d7](https://cloud.blockland.us/blobs/f5797c4decac42976c93ea87e58f882ed2a729d7)
+
+***
+
+To read about how this came to be, check out the [Introduction](https://github.com/Ahe4d/blockland-20-mac/wiki/Introduction) wiki page.
