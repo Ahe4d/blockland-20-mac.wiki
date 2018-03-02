@@ -1,5 +1,3 @@
-# Introduction
-
 The idea of looking for v20 Mac came to me when I was on the B4v21 Discord, a project that aims to provide a custom master server for older versions of Blockland and allowing Steam owners of the game to play v20 fully authenticated for the first time. Some of you may know that [Pecon7 hosts a site hosting old Blockland versions for Windows and Mac.](https://old.block.land) 
 
 ***
